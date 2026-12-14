@@ -11,5 +11,3 @@ with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as srv:
         print(f"client {addr}")
         data = conn.recv(1024)
         conn.sendall(data.upper())
-
-        
